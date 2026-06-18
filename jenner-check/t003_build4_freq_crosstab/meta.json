@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_build4_freq_crosstab",
+  "source_file": "Consume/legacy_sas/Build4.sas",
+  "source_blob_sha": "ea0f0c86cd3e94d7954b6018516cbbbd72cc4485",
+  "source_commit": "1d75a6a8c12dac3d84c2990193a2d8f2d09f3e20",
+  "tier": "mock_data",
+  "notes": "Build4's PROC FREQ summaries: the one-way TABLES list (missing list) plus the route*county two-way crosstab, with the original TITLE lines. Inline DATALINES sample replaces 'tcount.count15'; the original weekday/leg/TOTAL24C OUTPUT filter (OUT3IN) is preserved. Single-column INPUT specs written as equal-bound ranges."
+}

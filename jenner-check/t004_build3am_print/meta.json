@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_build3am_print",
+  "source_file": "Consume/legacy_sas/Build3am.sas",
+  "source_blob_sha": "ec5429cbf141a057bb8ab49482cd322cb2d3e292",
+  "source_commit": "1d75a6a8c12dac3d84c2990193a2d8f2d09f3e20",
+  "tier": "mock_data",
+  "notes": "Build3am's A.M. peak-period detail listing: per-county PROC SORT + PROC PRINT with ID route and the original VAR list (pm dir leg date descrip end7am end8am end9am total24) and TITLE lines. Inline DATALINES sample replaces 'tcount.count15'; original weekday/leg/TOTAL24C OUTPUT filter (OUT2IN) preserved. County blocks SF, SM, SCL retained as a representative subset. Single-column INPUT specs written as equal-bound ranges."
+}

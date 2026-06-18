@@ -1,0 +1,234 @@
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+TOTAL24C    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+A                  38    100.00           38       100.00
+
+                                  Cumulative    Cumulative
+YEAR    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+15             38    100.00           38       100.00
+
+                                   Cumulative    Cumulative
+MONTH    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+10              10     26.32           10        26.32
+11               6     15.79           16        42.11
+3                4     10.53           20        52.63
+4                5     13.16           25        65.79
+5                5     13.16           30        78.95
+9                8     21.05           38       100.00
+
+                                   Cumulative    Cumulative
+ROUTE    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+0001             8     21.05            8        21.05
+0024             7     18.42           15        39.47
+0080             5     13.16           20        52.63
+0101             2      5.26           22        57.89
+0280             6     15.79           28        73.68
+0680             3      7.89           31        81.58
+0880             7     18.42           38       100.00
+
+                                    Cumulative    Cumulative
+COUNTY    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+ALA               2      5.26            2         5.26
+CC                2      5.26            4        10.53
+LAK               2      5.26            6        15.79
+MRN               4     10.53           10        26.32
+NAP               3      7.89           13        34.21
+SBT               2      5.26           15        39.47
+SCL               3      7.89           18        47.37
+SCR               3      7.89           21        55.26
+SF                4     10.53           25        65.79
+SJ                4     10.53           29        76.32
+SM                2      5.26           31        81.58
+SOL               2      5.26           33        86.84
+SON               2      5.26           35        92.11
+YOL               3      7.89           38       100.00
+
+                                      Cumulative    Cumulative
+ROADTYPE    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+M                  38    100.00           38       100.00
+
+                                      Cumulative    Cumulative
+ROADTYPE    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+M                  38    100.00           38       100.00
+
+                                      Cumulative    Cumulative
+LOCATION    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+L                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+STATION    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+025                1      2.63            1         2.63
+026                1      2.63            2         5.26
+081                1      2.63            3         7.89
+115                1      2.63            4        10.53
+119                1      2.63            5        13.16
+169                1      2.63            6        15.79
+210                1      2.63            7        18.42
+221                1      2.63            8        21.05
+225                1      2.63            9        23.68
+229                1      2.63           10        26.32
+235                1      2.63           11        28.95
+274                1      2.63           12        31.58
+282                1      2.63           13        34.21
+285                1      2.63           14        36.84
+289                1      2.63           15        39.47
+342                1      2.63           16        42.11
+363                1      2.63           17        44.74
+413                1      2.63           18        47.37
+453                1      2.63           19        50.00
+454                1      2.63           20        52.63
+474                1      2.63           21        55.26
+520                1      2.63           22        57.89
+628                1      2.63           23        60.53
+631                1      2.63           24        63.16
+637                1      2.63           25        65.79
+672                1      2.63           26        68.42
+676                1      2.63           27        71.05
+680                1      2.63           28        73.68
+692                1      2.63           29        76.32
+734                1      2.63           30        78.95
+766                1      2.63           31        81.58
+798                1      2.63           32        84.21
+804                1      2.63           33        86.84
+854                1      2.63           34        89.47
+855                1      2.63           35        92.11
+922                2      5.26           37        97.37
+995                1      2.63           38       100.00
+
+                                 Cumulative    Cumulative
+LEG    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+A             11     28.95           11        28.95
+B              9     23.68           20        52.63
+O              9     23.68           29        76.32
+X              9     23.68           38       100.00
+
+                                     Cumulative    Cumulative
+END1AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END2AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END3AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END4AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END5AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END6AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END7AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                 38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END8AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                 38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END9AMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                 38    100.00           38       100.00
+
+                                      Cumulative    Cumulative
+END10AMC    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+                   38    100.00           38       100.00
+
+                                      Cumulative    Cumulative
+END11AMC    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+                   38    100.00           38       100.00
+
+                                      Cumulative    Cumulative
+END12NOC    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+                   38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END1PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END2PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END3PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END4PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                 38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END5PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                 38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END6PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                 38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END7PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END8PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                     Cumulative    Cumulative
+END9PMC    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                  38    100.00           38       100.00
+
+                                      Cumulative    Cumulative
+END10PMC    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+                   38    100.00           38       100.00
+
+                                      Cumulative    Cumulative
+END11PMC    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+                   38    100.00           38       100.00
+
+                                      Cumulative    Cumulative
+END12NIC    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+                   38    100.00           38       100.00

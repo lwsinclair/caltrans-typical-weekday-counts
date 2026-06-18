@@ -1,0 +1,16 @@
+These URLs are tied to a specific run and expire when the run is reaped — re-running the bundle through the runner regenerates them.
+
+## Files
+
+| name | content_type | size_bytes | url |
+|---|---|---|---|
+| listing.txt | text/plain | 1551 | https://api.jenneranalytics.com/v1/run/r_019ed83906577e408200ed69b4a85ae8/files/listing.txt?token=45572cfe88294a838acc634f404c2e44 |
+
+## Datasets
+
+| name | rows | columns | preview_url |
+|---|---|---|---|
+| count15 | 38 | ['ROUTE', 'ROUTESEQ', 'DISTRICTid', 'COUNTY', 'POSTMILP', 'PM', 'POSTMILS', 'LEG', 'DIR', 'ident', 'ROADTYPE', 'LOCATION', 'STATION', 'DESCRIP', 'YEAR', 'MONTH', 'DATE1', 'date', 'WEEKDAY', 'END1AM', 'END1AMC', 'END2AM', 'END2AMC', 'END3AM', 'END3AMC', 'END4AM', 'END4AMC', 'END5AM', 'END5AMC', 'END6AM', 'END6AMC', 'END7AM', 'END7AMC', 'END8AM', 'END8AMC', 'END9AM', 'END9AMC', 'END10AM', 'END10AMC', 'END11AM', 'END11AMC', 'END12NOO', 'END12NOC', 'END1PM', 'END1PMC', 'END2PM', 'END2PMC', 'END3PM', 'END3PMC', 'END4PM', 'END4PMC', 'END5PM', 'END5PMC', 'END6PM', 'END6PMC', 'END7PM', 'END7PMC', 'END8PM', 'END8PMC', 'END9PM', 'END9PMC', 'END10PM', 'END10PMC', 'END11PM', 'END11PMC', 'END12NIG', 'END12NIC', 'TOTAL24', 'TOTAL24C', 'DAYTOT', 'DAYTOTC'] | https://api.jenneranalytics.com/v1/run/r_019ed83906577e408200ed69b4a85ae8/datasets/count15?token=45572cfe88294a838acc634f404c2e44 |
+| out2in | 23 | ['ROUTE', 'ROUTESEQ', 'DISTRICTid', 'COUNTY', 'POSTMILP', 'PM', 'POSTMILS', 'LEG', 'DIR', 'ident', 'ROADTYPE', 'LOCATION', 'STATION', 'DESCRIP', 'YEAR', 'MONTH', 'DATE1', 'date', 'WEEKDAY', 'END1AM', 'END1AMC', 'END2AM', 'END2AMC', 'END3AM', 'END3AMC', 'END4AM', 'END4AMC', 'END5AM', 'END5AMC', 'END6AM', 'END6AMC', 'END7AM', 'END7AMC', 'END8AM', 'END8AMC', 'END9AM', 'END9AMC', 'END10AM', 'END10AMC', 'END11AM', 'END11AMC', 'END12NOO', 'END12NOC', 'END1PM', 'END1PMC', 'END2PM', 'END2PMC', 'END3PM', 'END3PMC', 'END4PM', 'END4PMC', 'END5PM', 'END5PMC', 'END6PM', 'END6PMC', 'END7PM', 'END7PMC', 'END8PM', 'END8PMC', 'END9PM', 'END9PMC', 'END10PM', 'END10PMC', 'END11PM', 'END11PMC', 'END12NIG', 'END12NIC', 'TOTAL24', 'TOTAL24C', 'DAYTOT', 'DAYTOTC'] | https://api.jenneranalytics.com/v1/run/r_019ed83906577e408200ed69b4a85ae8/datasets/out2in?token=45572cfe88294a838acc634f404c2e44 |
+| temp2 | 1 | ['ROUTE', 'ROUTESEQ', 'DISTRICTid', 'COUNTY', 'POSTMILP', 'PM', 'POSTMILS', 'LEG', 'DIR', 'ident', 'ROADTYPE', 'LOCATION', 'STATION', 'DESCRIP', 'YEAR', 'MONTH', 'DATE1', 'date', 'WEEKDAY', 'END1AM', 'END1AMC', 'END2AM', 'END2AMC', 'END3AM', 'END3AMC', 'END4AM', 'END4AMC', 'END5AM', 'END5AMC', 'END6AM', 'END6AMC', 'END7AM', 'END7AMC', 'END8AM', 'END8AMC', 'END9AM', 'END9AMC', 'END10AM', 'END10AMC', 'END11AM', 'END11AMC', 'END12NOO', 'END12NOC', 'END1PM', 'END1PMC', 'END2PM', 'END2PMC', 'END3PM', 'END3PMC', 'END4PM', 'END4PMC', 'END5PM', 'END5PMC', 'END6PM', 'END6PMC', 'END7PM', 'END7PMC', 'END8PM', 'END8PMC', 'END9PM', 'END9PMC', 'END10PM', 'END10PMC', 'END11PM', 'END11PMC', 'END12NIG', 'END12NIC', 'TOTAL24', 'TOTAL24C', 'DAYTOT', 'DAYTOTC'] | https://api.jenneranalytics.com/v1/run/r_019ed83906577e408200ed69b4a85ae8/datasets/temp2?token=45572cfe88294a838acc634f404c2e44 |
+

@@ -1,0 +1,86 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option PAGESIZE changed to 52.
+NOTE: DATA count15
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: Read 38 rows from DATALINES.
+NOTE: Wrote count15 (38 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA OUT1IN
+
+
+NOTE: Read 38 rows from count15.
+NOTE: Wrote OUT1IN (23 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA TEMP1
+
+
+NOTE: Read 23 rows from OUT1IN.
+NOTE: Wrote TEMP1 (2 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 2 rows from temp1.
+NOTE: Wrote temp1 (2 rows, 71 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA TEMP1
+
+
+NOTE: Read 23 rows from OUT1IN.
+NOTE: Wrote TEMP1 (1 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 1 rows from temp1.
+NOTE: Wrote temp1 (1 rows, 71 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA TEMP1
+
+
+NOTE: Read 23 rows from OUT1IN.
+NOTE: Wrote TEMP1 (1 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 1 rows from temp1.
+NOTE: Wrote temp1 (1 rows, 71 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA TEMP1
+
+
+NOTE: Read 23 rows from OUT1IN.
+NOTE: Wrote TEMP1 (2 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 2 rows from temp1.
+NOTE: Wrote temp1 (2 rows, 71 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

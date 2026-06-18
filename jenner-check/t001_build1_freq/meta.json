@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_build1_freq",
+  "source_file": "Consume/legacy_sas/Build1.sas",
+  "source_blob_sha": "e08390ad98db819f1852324754fda12ffe24206b",
+  "source_commit": "1d75a6a8c12dac3d84c2990193a2d8f2d09f3e20",
+  "tier": "mock_data",
+  "notes": "Build1's fixed-width Caltrans count parser + its PROC FREQ table list. External 'c:\\counts\\2015\\count15.dat' FILENAME/INFILE replaced with an inline DATALINES sample of 38 records laid out at the original column positions. Single-column INPUT specs (e.g. LEG $ 25) written as explicit equal-bound ranges (LEG $ 25-25); identical columns read. PROC FREQ TABLES list unchanged."
+}

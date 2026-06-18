@@ -1,0 +1,116 @@
+                                                                                                                  Page 1
+                                                  Statistical Summary                                                   
+                            2015 Observed Traffic Counts-State Highways-San Francisco County                            
+                                     Count Days: Tuesdays, Wednesdays and Thursdays                                     
+
+--------------------------------- ROUTE=0001 PM=1 DIR=S LEG=O DESCRIP=RTE 0001 NR JCT ----------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean     Std Dev     Minimum     Maximum
+ -----------------------------------------------------------------
+ END7AM          1        4517           0        4517        4517
+ END8AM          1         762           0         762         762
+ END9AM          1        4887           0        4887        4887
+ END4PM          1        3506           0        3506        3506
+ END5PM          1         310           0         310         310
+ END6PM          1         294           0         294         294
+ TOTAL24         1       17280           0       17280       17280
+ -----------------------------------------------------------------
+
+
+-------------------------------- ROUTE=0880 PM=16.9 DIR=S LEG=O DESCRIP=RTE 0880 NR JCT --------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean     Std Dev     Minimum     Maximum
+ -----------------------------------------------------------------
+ END7AM          1        3162           0        3162        3162
+ END8AM          1         842           0         842         842
+ END9AM          1        2990           0        2990        2990
+ END4PM          1        2867           0        2867        2867
+ END5PM          1        4995           0        4995        4995
+ END6PM          1        2216           0        2216        2216
+ TOTAL24         1       10695           0       10695       10695
+ -----------------------------------------------------------------
+
+                                                                                                                  Page 1
+                                                  Statistical Summary                                                   
+                              2015 Observed Traffic Counts-State Highways-San Mateo County                              
+                                     Count Days: Tuesdays, Wednesdays and Thursdays                                     
+
+-------------------------------- ROUTE=0024 PM=9.31 DIR=W LEG=A DESCRIP=RTE 0024 NR JCT --------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean     Std Dev     Minimum     Maximum
+ -----------------------------------------------------------------
+ END7AM          1        1382           0        1382        1382
+ END8AM          1        3082           0        3082        3082
+ END9AM          1        2960           0        2960        2960
+ END4PM          1        1766           0        1766        1766
+ END5PM          1        2237           0        2237        2237
+ END6PM          1         634           0         634         634
+ TOTAL24         1       84840           0       84840       84840
+ -----------------------------------------------------------------
+
+
+                                                                                                                  Page 2
+                                                                                                                  Page 2
+                                                  Statistical Summary                                                  2
+                             2015 Observed Traffic Counts-State Highways-Santa Clara County
+                                     Count Days: Tuesdays, Wednesdays and Thursdays
+
+------------------------------- ROUTE=0001 PM=15.39 DIR=E LEG=X DESCRIP=RTE 0001 NR JCT --------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean     Std Dev     Minimum     Maximum
+ -----------------------------------------------------------------
+ END7AM          1         988           0         988         988
+ END8AM          1        4448           0        4448        4448
+ END9AM          1        2235           0        2235        2235
+ END4PM          1        2836           0        2836        2836
+ END5PM          1         963           0         963         963
+ END6PM          1        2454           0        2454        2454
+ TOTAL24         1       61985           0       61985       61985
+ -----------------------------------------------------------------
+
+                                                                                                                  Page 2
+                                                  Statistical Summary                                                  2
+                               2015 Observed Traffic Counts-State Highways-Alameda County
+                                     Count Days: Tuesdays, Wednesdays and Thursdays
+
+------------------------------- ROUTE=0001 PM=23.96 DIR=N LEG=X DESCRIP=RTE 0001 NR JCT --------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean     Std Dev     Minimum     Maximum
+ -----------------------------------------------------------------
+ END7AM          1        2011           0        2011        2011
+ END8AM          1         524           0         524         524
+ END9AM          1        2023           0        2023        2023
+ END4PM          1        4697           0        4697        4697
+ END5PM          1         695           0         695         695
+ END6PM          1         751           0         751         751
+ TOTAL24         1       68699           0       68699       68699
+ -----------------------------------------------------------------
+
+
+-------------------------------- ROUTE=0280 PM=0.13 DIR=S LEG=O DESCRIP=RTE 0280 NR JCT --------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean     Std Dev     Minimum     Maximum
+ -----------------------------------------------------------------
+ END7AM          1        4208           0        4208        4208
+ END8AM          1        1679           0        1679        1679
+ END9AM          1        1302           0        1302        1302
+ END4PM          1        3113           0        3113        3113
+ END5PM          1        1373           0        1373        1373
+ END6PM          1        4468           0        4468        4468
+ TOTAL24         1       74514           0       74514       74514
+ -----------------------------------------------------------------
+
+
+                                                                                                                  Page 3

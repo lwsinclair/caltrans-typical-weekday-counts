@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_build2_means",
+  "source_file": "Consume/legacy_sas/build2.sas",
+  "source_blob_sha": "ae314f673beec763da59d34ab3091be027b678a2",
+  "source_commit": "1d75a6a8c12dac3d84c2990193a2d8f2d09f3e20",
+  "tier": "mock_data",
+  "notes": "build2's per-county PROC MEANS summary. Inline DATALINES sample replaces the 'tcount' libname/count15 dataset; original weekday/leg/TOTAL24C OUTPUT filter (OUT1IN) and per-county PROC SORT + PROC MEANS BY route pm dir leg descrip with the original TITLE lines and VAR list are unchanged. County blocks SF, SM, SCL, ALA retained as a representative subset of the original 16. Single-column INPUT specs written as equal-bound ranges."
+}

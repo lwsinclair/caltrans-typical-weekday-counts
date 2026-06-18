@@ -1,0 +1,31 @@
+                                                                                                                  Page 1
+                       Detailed 2015 Observed Traffic Counts-State Highways-San Francisco County                        
+                                     Count Days: Tuesdays, Wednesdays and Thursdays                                     
+                                                    A.M. Peak Period                                                    
+
+
+ROUTE    PM  DIR  LEG     date          DESCRIP  END7AM  END8AM  END9AM  TOTAL24
+-----  ----  ---  ---  -------  ---------------  ------  ------  ------  -------
+0001      1  S    O    24APR15  RTE 0001 NR JCT    4517     762    4887    17280
+0880   16.9  S    O    04MAY15  RTE 0880 NR JCT    3162     842    2990    10695
+
+                                                                                                                  Page 1
+                         Detailed 2015 Observed Traffic Counts-State Highways-San Mateo County                          
+                                     Count Days: Tuesdays, Wednesdays and Thursdays                                     
+                                                    A.M. Peak Period                                                    
+
+
+ROUTE    PM  DIR  LEG     date          DESCRIP  END7AM  END8AM  END9AM  TOTAL24
+-----  ----  ---  ---  -------  ---------------  ------  ------  ------  -------
+0024   9.31  W    A    21SEP15  RTE 0024 NR JCT    1382    3082    2960    84840
+
+                                                                                                                  Page 1
+                        Detailed 2015 Observed Traffic Counts-State Highways-Santa Clara County                         
+                                     Count Days: Tuesdays, Wednesdays and Thursdays                                     
+                                                    A.M. Peak Period                                                    
+
+
+ROUTE     PM  DIR  LEG     date          DESCRIP  END7AM  END8AM  END9AM  TOTAL24
+-----  -----  ---  ---  -------  ---------------  ------  ------  ------  -------
+0001   15.39  E    X    28OCT15  RTE 0001 NR JCT     988    4448    2235    61985
+

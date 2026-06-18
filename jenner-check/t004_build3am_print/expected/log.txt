@@ -1,0 +1,82 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option PAGESIZE changed to 52.
+NOTE: DATA count15
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: Read 38 rows from DATALINES.
+NOTE: Wrote count15 (38 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA OUT2IN
+
+
+NOTE: Read 38 rows from count15.
+NOTE: Wrote OUT2IN (23 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA TEMP2
+
+
+NOTE: Read 23 rows from OUT2IN.
+NOTE: Wrote TEMP2 (2 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 2 rows from temp2.
+NOTE: Wrote temp2 (2 rows, 71 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Detailed 2015 Observed Traffic Counts-State Highways-San Francisco County.
+NOTE: Option TITLE2 changed to Count Days: Tuesdays, Wednesdays and Thursdays.
+NOTE: Option TITLE3 changed to A.M. Peak Period.
+NOTE: PROC PRINT data=
+
+NOTE: PROC PRINT completed: 2 observations printed, 9 variables
+NOTE: DATA TEMP2
+
+
+NOTE: Read 23 rows from OUT2IN.
+NOTE: Wrote TEMP2 (1 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 1 rows from temp2.
+NOTE: Wrote temp2 (1 rows, 71 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Detailed 2015 Observed Traffic Counts-State Highways-San Mateo County.
+NOTE: Option TITLE2 changed to Count Days: Tuesdays, Wednesdays and Thursdays.
+NOTE: Option TITLE3 changed to A.M. Peak Period.
+NOTE: PROC PRINT data=
+
+NOTE: PROC PRINT completed: 1 observations printed, 9 variables
+NOTE: DATA TEMP2
+
+
+NOTE: Read 23 rows from OUT2IN.
+NOTE: Wrote TEMP2 (1 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 1 rows from temp2.
+NOTE: Wrote temp2 (1 rows, 71 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Detailed 2015 Observed Traffic Counts-State Highways-Santa Clara County.
+NOTE: Option TITLE2 changed to Count Days: Tuesdays, Wednesdays and Thursdays.
+NOTE: Option TITLE3 changed to A.M. Peak Period.
+NOTE: PROC PRINT data=
+
+NOTE: PROC PRINT completed: 1 observations printed, 9 variables

@@ -1,0 +1,31 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA count15
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: Read 38 rows from DATALINES.
+NOTE: Wrote count15 (38 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_total24c.spec.json
+NOTE: ODS plot written: freq_year.spec.json
+NOTE: ODS plot written: freq_month.spec.json
+NOTE: ODS plot written: freq_route.spec.json
+NOTE: ODS plot written: freq_county.spec.json
+NOTE: ODS plot written: freq_roadtype.spec.json
+NOTE: ODS plot written: freq_roadtype.spec.json
+NOTE: ODS plot written: freq_location.spec.json
+NOTE: ODS plot written: freq_station.spec.json
+NOTE: ODS plot written: freq_leg.spec.json
+NOTE: ODS plot written: freq_end7amc.spec.json
+NOTE: ODS plot written: freq_end8amc.spec.json
+NOTE: ODS plot written: freq_end9amc.spec.json
+NOTE: ODS plot written: freq_end4pmc.spec.json
+NOTE: ODS plot written: freq_end5pmc.spec.json
+NOTE: ODS plot written: freq_end6pmc.spec.json
+NOTE: PROC FREQ statement used.
